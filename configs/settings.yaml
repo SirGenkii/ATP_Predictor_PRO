@@ -1,0 +1,71 @@
+# Paramètres globaux du projet (chemins, fenêtres, hyperparamètres)
+paths:
+  project_root: "."
+  data_root: "data"
+  raw: "data/00_raw"
+  bronze: "data/01_bronze"
+  silver: "data/02_silver"
+  gold: "data/03_gold"
+  models: "models"
+  logs: "logs"
+  feast_store: "data/feast"
+  feature_repo: "feature_repo"
+  notebooks: "notebooks"
+
+raw_sources:
+  tml_repo_dir: "data/00_raw/git-data/TML-Database"
+  flashscore_dir: "data/00_raw/flashscore"
+  flashscore_matches_dir: "data/00_raw/flashscore/05"
+  flashscore_manual_round_dates: "data/00_raw/flashscore/manual_round_dates.csv"
+  odds_tennisdata_dir: "data/00_raw/odds/tennisdata"
+  odds_oddsportal_dir: "data/00_raw/odds/oddsportal"
+  rankings_dir: "data/00_raw/rankings"
+
+bronze_ingest:
+  tml_repo_url: "https://github.com/Tennismylife/TML-Database.git"
+  tml_repo_dir: "data/00_raw/git-data/TML-Database"
+  first_year: 1990
+  state_file: "data/00_raw/git-data/TML-Database/.last_ingested_commit"
+  output_dir: "data/01_bronze"
+  odds_debug_dir: "data/01_bronze/odds_debug"
+  flashscore_matches_dir: "data/00_raw/flashscore/05"
+  flashscore_manual_round_dates: "data/00_raw/flashscore/manual_round_dates.csv"
+
+odds:
+  tennisdata_dir: "data/00_raw/odds/tennisdata"
+  oddsportal_dir: "data/00_raw/odds/oddsportal"
+  fetch_use_current_year: false
+
+rankings:
+  atp_points_dir: "data/00_raw/rankings"
+
+mlflow:
+  tracking_uri: "logs/mlruns"
+  artifacts_uri: "logs/mlruns"
+  totals_experiment: "totals_ou"
+
+model:
+  registry_name: "tennis_total_nb"
+  nb_baseline:
+    distribution: "neg_bin"
+    calibration: "isotonic"
+  hold_model:
+    kind: "ridge"
+
+prefect:
+  api_url: "http://127.0.0.1:4200/api"
+
+feast:
+  project: "tennis_total_games"
+
+ml_defaults:
+  max_workers: 4
+
+data:
+  start: "1990-01-01"
+  end: null
+  surfaces: ["Hard", "Clay", "Grass"]
+
+windows:
+  rolling_days: [30, 90, 365]
+  fatigue_days: 14

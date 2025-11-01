@@ -1,0 +1,35 @@
+[project]
+name = "atp-predictor-pro"
+version = "0.1.0"
+description = "Pipeline ML pour la prédiction du total de jeux ATP"
+authors = [{ name = "Ju" }]
+requires-python = ">=3.11"
+dependencies = [
+  "polars",
+  "duckdb",
+  "feast",
+  "prefect",
+  "pandera[polars]",
+  "mlflow",
+  "scikit-learn",
+  "numpy",
+  "scipy",
+  "PyYAML"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+  "ipython",
+  "jupyter",
+  "ipykernel"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]

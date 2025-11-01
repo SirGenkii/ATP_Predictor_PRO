@@ -1,0 +1,15 @@
+# Dépendances de base pour installation rapide (en plus du package editable)
+polars
+duckdb
+feast
+prefect
+pandera[polars]
+mlflow
+scikit-learn
+numpy
+scipy
+PyYAML
+jupyter
+ipykernel
+pytest
+ruff

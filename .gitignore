@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+.dist/
+build/
+.eggs/
+.venv/
+.env
+.env.local
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+
+# Data artifacts
+/data/00_raw/
+/data/01_bronze/
+/data/02_silver/
+/data/03_gold/
+/data/feast/
+
+# Prefect & Feast generated files
+*.db
+*.lock
+/.prefect/
+/.feast/
+
+# Editors & OS
+.DS_Store
+.idea/
+.vscode/

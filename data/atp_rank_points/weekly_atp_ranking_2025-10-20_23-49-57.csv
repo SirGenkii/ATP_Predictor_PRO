@@ -1,0 +1,2188 @@
+rank,points,first_name,last_name
+1,11340,Carlos,Alcaraz
+2,10000,Jannik,Sinner
+3,5930,Alexander,Zverev
+4,4645,Taylor,Fritz
+5,4580,Novak,Djokovic
+6,4100,Ben,Shelton
+7,3935,Alex de,Minaur
+8,3685,Lorenzo,Musetti
+9,3590,Jack,Draper
+10,3180,Holger,Rune
+11,3145,Casper,Ruud
+12,3145,Felix,Auger-Aliassime
+13,2950,Karen,Khachanov
+14,2810,Daniil,Medvedev
+15,2560,Andrey,Rublev
+16,2430,Alexander,Bublik
+17,2415,Jiri,Lehecka
+18,2285,Alejandro Davidovich,Fokina
+19,2265,Jakub,Mensik
+20,2110,Tommy,Paul
+21,2085,Francisco,Cerundolo
+22,1975,Flavio,Cobolli
+23,1928,Denis,Shapovalov
+24,1880,Ugo,Humbert
+25,1725,Stefanos,Tsitsipas
+26,1649,Luciano,Darderi
+27,1590,Arthur,Rinderknech
+28,1565,Tallon,Griekspoor
+29,1560,Frances,Tiafoe
+30,1560,Arthur,Fils
+31,1545,Tomas,Machac
+32,1470,Brandon,Nakashima
+33,1455,Giovanni Mpetshi,Perricard
+34,1440,Alex,Michelsen
+35,1433,Cameron,Norrie
+36,1398,Corentin,Moutet
+37,1380,Grigor,Dimitrov
+38,1316,Learner,Tien
+39,1283,Valentin,Vacherot
+40,1274,Zizou,Bergs
+41,1228,Gabriel,Diallo
+42,1208,Jaume,Munar
+43,1155,Sebastian,Baez
+44,1153,Alexandre,Muller
+45,1130,Lorenzo,Sonego
+46,1129,Joao,Fonseca
+47,1120,Nuno,Borges
+48,1090,Alexei,Popyrin
+49,1065,Fabian,Marozsan
+50,1053,Camilo Ugo,Carabelli
+51,1048,Daniel,Altmaier
+52,1041,Miomir,Kecmanovic
+53,986,Marton,Fucsovics
+54,980,Benjamin,Bonzi
+55,967,Jenson,Brooksby
+56,960,Sebastian,Korda
+57,925,Marcos,Giron
+58,917,Adrian,Mannarino
+59,905,Matteo,Berrettini
+60,905,Tomas Martin,Etcheverry
+61,902,Arthur,Cazaux
+62,895,Reilly,Opelka
+63,883,Damir,Dzumhur
+64,880,Francisco,Comesana
+65,877,Aleksandar,Kovacevic
+66,875,Gael,Monfils
+67,875,Hamad,Medjedovic
+68,874,Terence,Atmane
+69,869,Valentin,Royer
+70,836,Kamil,Majchrzak
+71,834,Ethan,Quinn
+72,818,Matteo,Arnaldi
+73,813,Raphael,Collignon
+74,796,Adam,Walton
+75,792,Alejandro,Tabilo
+76,785,Hubert,Hurkacz
+77,783,Mattia,Bellucci
+78,774,Quentin,Halys
+79,772,Jordan,Thompson
+80,760,Jesper de,Jong
+81,754,Jacob,Fearnley
+82,752,Botic van de,Zandschulp
+83,747,Luca,Nardi
+84,738,Laslo,Djere
+85,735,Mariano,Navone
+86,727,Juan Manuel,Cerundolo
+87,720,Roberto Bautista,Agut
+88,718,Pedro,Martinez
+89,709,Marin,Cilic
+90,699,Dalibor,Svrcina
+91,698,Jan-Lennard,Struff
+92,682,Emilio,Nava
+93,680,Shintaro,Mochizuki
+94,677,Vit,Kopriva
+95,676,Filip,Misolic
+96,673,Nikoloz,Basilashvili
+97,668,Pablo Carreno,Busta
+98,662,Tristan,Schoolkate
+99,662,Alexander,Shevchenko
+100,658,Aleksandar,Vukic
+101,639,Thiago Agustin,Tirante
+102,620,Carlos,Taberner
+103,618,Eliot,Spizzirri
+104,609,David,Goffin
+105,599,Christopher,O'Connell
+106,582,Rinky,Hijikata
+107,579,Cristian,Garin
+108,578,James,Duckworth
+109,565,Brandon,Holt
+110,562,Mackenzie,McDonald
+111,559,Ignacio,Buse
+112,557,Borna,Coric
+113,553,Hugo,Gaston
+114,551,Nicolas,Jarry
+115,551,Yunchaokete,Bu
+116,545,Kei,Nishikori
+117,538,Dusan,Lajovic
+118,537,Tomas Barrios,Vera
+119,536,Dino,Prizmic
+120,524,Otto,Virtanen
+121,514,Alexander,Blockx
+122,514,Liam,Draxl
+123,509,Nishesh,Basavareddy
+124,507,Lukas,Klein
+125,503,Chun-Hsin,Tseng
+126,502,Yannick,Hanfmann
+127,501,Jaime,Faria
+128,497,Roman Andres,Burruchaga
+129,495,Roberto Carballes,Baena
+130,489,Billy,Harris
+131,488,Roman,Safiullin
+132,488,Hugo,Dellien
+133,483,Vilius,Gaubas
+134,482,Jan,Choinski
+135,479,Martin,Landaluce
+136,478,Colton,Smith
+137,473,Nicolai Budkov,Kjaer
+138,463,Sebastian,Ofner
+139,462,Francesco,Passaro
+140,458,Marco,Trungelliti
+141,456,Elmer,Moller
+142,446,Pierre-Hugues,Herbert
+143,446,Andrea,Pellegrino
+144,446,Moez,Echargui
+145,443,Zachary,Svajda
+146,433,Ugo,Blanchet
+147,429,Mark,Lajal
+148,411,Tristan,Boyer
+149,411,Daniel Elahi,Galan
+150,407,Matteo,Gigante
+151,386,Kyrian,Jacquet
+152,384,Yoshihito,Nishioka
+153,384,Francesco,Maestrelli
+154,383,Jurij,Rodionov
+155,376,Guy Den,Ouden
+156,375,Coleman,Wong
+157,375,Giulio,Zeppieri
+158,372,Stan,Wawrinka
+159,369,Zsombor,Piros
+160,368,Luka,Mikrut
+161,360,Henrique,Rocha
+162,360,Juan Pablo,Ficovich
+163,348,Jerome,Kym
+164,348,Titouan,Droguet
+165,347,Luca Van,Assche
+166,344,Patrick,Kypson
+167,341,Yosuke,Watanuki
+168,338,August,Holmgren
+169,336,Daniel,Merida
+170,335,Hady,Habib
+171,328,Alex,Barrena
+172,327,Thiago,Monteiro
+173,327,Felipe Meligeni,Alves
+174,326,Leandro,Riedi
+175,323,Harold,Mayot
+176,323,Hugo,Grenier
+177,322,Rei,Sakamoto
+178,322,Yibing,Wu
+179,321,Taro,Daniel
+180,317,Daniel,Evans
+181,315,Michael,Zheng
+182,313,Bernard,Tomic
+183,308,Kimmer,Coppejans
+184,307,Lukas,Neumayer
+185,301,Jason,Kubler
+186,299,Jack Pinnington,Jones
+187,298,Alexis,Galarneau
+188,295,Christopher,Eubanks
+189,295,Oliver,Crawford
+190,291,Adolfo Daniel,Vallejo
+191,290,Chris,Rodesch
+192,290,Ryan,Peniston
+193,288,Thiago Seyboth,Wild
+194,285,Benjamin,Hassan
+195,285,Sho,Shimabukuro
+196,284,Federico,Coria
+197,281,Alex,Bolt
+198,281,James,Trotter
+199,279,Alex,Molcan
+200,277,Rodrigo Pacheco,Mendez
+201,277,Jay,Clarke
+202,275,Elias,Ymer
+203,275,Nicolas,Mejia
+204,274,Pablo Llamas,Ruiz
+205,274,Gauthier,Onclin
+206,273,James,McCabe
+207,272,Federico Agustin,Gomez
+208,272,Martin,Damm
+209,272,Nerman,Fatic
+210,267,Rafael,Jodar
+211,267,Joao Lucas Reis Da,Silva
+212,266,Luka,Pavlovic
+213,266,Daniel,Rincon
+214,264,Arthur,Fery
+215,264,George,Loffhagen
+216,262,Yuta,Shimizu
+217,260,Dan,Added
+218,259,Vitaliy,Sachko
+219,259,Calvin,Hemery
+220,259,Gonzalo,Bueno
+221,257,Borna,Gojo
+222,256,Alvaro Guillen,Meza
+223,255,Juncheng,Shang
+224,255,Dmitry,Popko
+225,251,Genaro Alberto,Olivieri
+226,248,Sascha Gueymard,Wayenburg
+227,247,Federico,Cina
+228,247,Facundo Diaz,Acosta
+229,247,Li,Tu
+230,247,Arthur,Bouquier
+231,247,Zdenek,Kolar
+232,246,Gilles Arnaud,Bailly
+233,245,Stefano,Travaglia
+234,245,Yu Hsiou,Hsu
+235,245,Justin,Engel
+236,245,Arthur,Gea
+237,244,Lloyd,Harris
+238,242,Johannus,Monday
+239,240,Murphy,Cassone
+240,240,Clement,Chidekh
+241,238,Timofey,Skatov
+242,235,Santiago Rodriguez,Taverna
+243,232,Patrick,Zahraj
+244,228,Mitchell,Krueger
+245,227,Frederico Ferreira,Silva
+246,225,Joel,Schwaerzler
+247,224,Viktor,Durasovic
+248,224,Juan Carlos Prado,Angelo
+249,222,Dimitar,Kuzmanov
+250,220,Fajing,Sun
+251,219,Geoffrey,Blancaneaux
+252,218,Dane,Sweeny
+253,217,Rio,Noguchi
+254,215,Ilia,Simakin
+255,214,Matej,Dodig
+256,213,Alejandro Moro,Canas
+257,212,Marc-Andrea,Huesler
+258,209,Marko,Topo
+259,209,Murkel,Dellien
+260,209,Lautaro,Midon
+261,208,Clement,Tabur
+262,208,Sumit,Nagal
+263,206,Henri,Squire
+264,205,Daniel,Michalski
+265,204,Marco,Cecchinato
+266,204,Pol Martin,Tiffon
+267,203,Richard,Gasquet
+268,203,Remy,Bertola
+269,202,Alex,Rybakov
+270,200,Yi,Zhou
+271,200,Petr Bar,Biryukov
+272,200,Ivan,Gakhov
+273,200,Lorenzo,Giustino
+274,199,Daniil,Glinka
+275,198,Edas,Butvilas
+276,198,Abdullah,Shelbayh
+277,198,Filip Cristian,Jianu
+278,196,Tom,Paris
+279,196,Matias,Soto
+280,193,Marat,Sharipov
+281,193,Tiago,Pereira
+282,192,Andres,Andrade
+283,191,Dominic,Stricker
+284,191,Tom,Gentzsch
+285,190,Andrea,Collarini
+286,189,Omar,Jasika
+287,189,Andres,Martin
+288,189,Garrett,Johns
+289,187,Eliakim,Coulibaly
+290,187,Stefanos,Sakellaridis
+291,187,Marek,Gengel
+292,186,Constant,Lestienne
+293,185,Beibit,Zhukayev
+294,185,Nicolas,Kicker
+295,183,Mikhail,Kukushkin
+296,183,Pedro Boscardin,Dias
+297,181,Aziz,Dougaz
+298,180,Tyler,Zink
+299,178,Michael,Mmoh
+300,178,Mats,Rosenkranz
+301,177,Yasutaka,Uchiyama
+302,177,Saba,Purtseladze
+303,176,Fabrizio,Andaloro
+304,176,Robin,Bertrand
+305,175,Thanasi,Kokkinakis
+306,174,Hynek,Barton
+307,174,Max,Houkes
+308,173,Norbert,Gombos
+309,173,Christoph,Negritu
+310,172,Jakub,Paul
+311,172,Nikolas Sanchez,Izquierdo
+312,170,Mika,Brunold
+313,170,Franco,Agamenone
+314,168,Alibek,Kachmazov
+315,168,Jie,Cui
+316,164,Matheus Pucinelli De,Almeida
+317,164,Kaichi,Uchida
+318,163,Florent,Bax
+319,162,Aidan,Mayo
+320,162,Moerani,Bouzige
+321,161,Gustavo,Heide
+322,161,Matteo,Martineau
+323,160,Mathys,Erhard
+324,160,Michael,Geerts
+325,158,Christian,Langmo
+326,157,Juan Pablo,Varillas
+327,157,Renta,Tokuda
+328,156,Denis,Yevseyev
+329,155,Alfredo,Perez
+330,153,Nicolas Alvarez,Varona
+331,153,Diego,Dedura
+332,152,Gastao,Elias
+333,152,Adria Soriano,Barrera
+334,152,Kilian,Feldbausch
+335,151,Jacopo,Berrettini
+336,151,Sandro,Kopp
+337,151,Giles,Hussey
+338,151,Miguel,Damas
+339,151,Daniel Dutra da,Silva
+340,150,Gabi Adrian,Boitan
+341,149,Harry,Wendelken
+342,148,Darwin,Blanch
+343,147,Andrea,Vavassori
+344,147,Aslan,Karatsev
+345,146,Inaki Montes-De La,Torre
+346,145,Oleg,Prihodko
+347,144,Lilian,Marmousez
+348,143,Charles,Broom
+349,143,Patrick,Maloney
+350,143,Andre,Ilagan
+351,141,Gabriele,Piraino
+352,141,Robert,Strombachs
+353,140,Andrej,Nedic
+354,140,Gonzalo,Villanueva
+355,138,Albert,Ramos-Vinolas
+356,137,Maxim,Mrva
+357,137,Luca,Potenza
+358,136,Philip,Henning
+359,136,Javier Barranco,Cosano
+360,136,Alastair,Gray
+361,136,Franco,Roncadelli
+362,136,Hamish,Stewart
+363,136,Maximus,Jones
+364,135,Nicolas Moreno De,Alboran
+365,135,Hyeon,Chung
+366,135,Sanhui,Shin
+367,135,Carlos Sanchez,Jover
+368,135,Antoine,Escoffier
+369,134,Oliver,Tarvet
+370,132,Roberto Cid,Subervi
+371,132,Paul,Jubb
+372,132,Duje,Ajdukovic
+373,132,Viacheslav,Bielinskyi
+374,132,Guido Ivan,Justo
+375,131,Samir,Banerjee
+376,131,Andrej,Martin
+377,131,Milos,Karol
+378,130,Petr,Brunclik
+379,130,Henry,Searle
+380,130,Corentin,Denolly
+381,128,Lucas,Poullain
+382,128,Federico,Bondioli
+383,127,Stuart,Parker
+384,126,Alexey,Vatutin
+385,125,Zhizhen,Zhang
+386,125,Trevor,Svajda
+387,125,Svyatoslav,Gulin
+388,124,Federico,Arnaboldi
+389,124,Aryan,Shah
+390,123,Stefan,Dostanic
+391,123,Mariano,Kestelboim
+392,123,Andrea,Picchione
+393,123,Mili,Poljicak
+394,123,Alexandr,Binda
+395,122,Khumoyun,Sultanov
+396,122,Hiroki,Moriya
+397,121,Max Hans,Rehberg
+398,121,Antoine,Ghibaudo
+399,121,Raul,Brancaccio
+400,121,Jelle,Sels
+401,120,Facundo,Bagnis
+402,120,Hernan,Casanova
+403,120,Yanki,Erel
+404,119,Luca,Castelnuovo
+405,118,Juan Bautista,Torres
+406,117,Gregoire,Barrere
+407,117,Liam,Broady
+408,116,Yan,Bai
+409,116,Facundo,Mena
+410,115,Martin,Krumich
+411,115,Kasidit,Samrej
+412,114,Ricardas,Berankis
+413,113,Daniel,Milavsky
+414,113,Max Alcala,Gurri
+415,112,Cezar,Cretu
+416,111,Renzo,Olivo
+417,109,Bernabe Zapata,Miralles
+418,109,Pedro,Sakamoto
+419,109,Mateus,Alves
+420,109,Matthew,Dellavedova
+421,108,Daniel,Masur
+422,107,Marc,Polmans
+423,107,Alex,Hernandez
+424,106,Rudolf,Molleker
+425,106,Giovanni,Fonio
+426,106,Neil,Oberleitner
+427,106,Lorenzo Joaquin,Rodriguez
+428,105,Blake,Ellis
+429,105,Lorenzo,Carboni
+430,105,Tadeas,Paroulek
+431,104,Karan,Singh
+432,104,Olle,Wallin
+433,103,Aristotelis,Thanos
+434,103,Mae,Malige
+435,102,Cedrik-Marcel,Stebe
+436,102,Oriol Roca,Batalla
+437,102,Alex Marti,Pujolras
+438,101,Juan Carlos,Aguilar
+439,101,Max,Wiskandt
+440,101,Yusuke,Takahashi
+441,101,Dali,Blanch
+442,101,Luciano Emanuel,Ambrogi
+443,100,Max,Basing
+444,100,Philip,Sekulic
+445,99,Carlo Alberto,Caniato
+446,99,Hikaru,Shiraishi
+447,98,Akira,Santillan
+448,98,Branko,Djuric
+449,97,Stefan,Kozlov
+450,97,David Jorda,Sanchis
+451,97,Radu,Albot
+452,97,Mukund,Sasikumar
+453,97,Dennis,Novak
+454,96,Pavel,Kotov
+455,96,Jonas,Forejtek
+456,96,Karue,Sell
+457,96,Lukas,Pokorny
+458,95,Marvin,Moeller
+459,95,Michele,Ribecai
+460,94,Dan,Martin
+461,94,Nicholas David,Ionel
+462,93,Etienne,Donnet
+463,93,Edward,Winter
+464,93,Nikolay,Vylegzhanin
+465,93,Sergey,Fomin
+466,93,Filip,Peliwo
+467,92,Bor,Artnak
+468,92,Enrico Dalla,Valle
+469,92,Masamichi,Imamura
+470,92,Andrew,Fenty
+471,92,Vladyslav,Orlov
+472,91,Laurent,Lokoli
+473,91,Tibo,Colson
+474,91,Ryan,Nijboer
+475,90,Anton,Matusevich
+476,90,Mirza,Basic
+477,90,Ergi,Kirkin
+478,90,Oleksii,Krutykh
+479,90,Alexander,Weis
+480,89,Soonwoo,Kwon
+481,89,Henry,Bernet
+482,89,Jay,Friend
+483,89,Raphael,Perot
+484,89,Govind,Nanda
+485,89,Sean,Cuenin
+486,89,Maximilian,Neuchrist
+487,89,Pietro,Fellin
+488,89,Maxim,Zhukov
+489,89,Tsung-Hao,Huang
+490,89,Andrey,Chepelev
+491,88,Gonzalo,Oliveira
+492,88,Egor,Agafonov
+493,88,Kokoro,Isomura
+494,87,Yuki,Mochizuki
+495,87,Dominik,Palan
+496,87,Maxwell,Mckennon
+497,87,Oleksandr,Ovcharenko
+498,87,Pedro,Araujo
+499,87,Tommaso,Compagnucci
+500,86,Florian,Broska
+501,86,Ryuki,Matsuda
+502,86,Joao Eduardo,Schiessl
+503,86,Olaf,Pieczkowski
+504,86,Alvin Nicholas,Tudorica
+505,86,Jack,Loge
+506,86,Tristan,McCormick
+507,85,Gianluca,Cadenasso
+508,84,Felix,Gill
+509,84,Woobin,Shin
+510,84,Eric,Vanshelboim
+511,84,Gabriele,Pennaforti
+512,84,Maxime,Janvier
+513,83,Dominik,Koepfer
+514,83,Juan Manuel La,Serna
+515,83,Loann,Massard
+516,82,Nicolas,Arseneault
+517,82,Pedro Vives,Marcos
+518,82,Jake,Delaney
+519,81,Dhakshineswar,Suresh
+520,81,Toby,Samuel
+521,81,Ioannis,Xilas
+522,81,Iliyan,Radulov
+523,81,Cannon,Kingsley
+524,81,Leo,Borg
+525,80,Vadym,Ursu
+526,80,Petr,Nesterov
+527,79,Takuya,Kumasaka
+528,79,Keegan,Smith
+529,79,Tung-Lin,Wu
+530,79,Eero,Vasa
+531,78,Alexander,Ritschard
+532,78,Dan Alexandru,Tomescu
+533,78,Jozef,Kovalik
+534,77,Stefano,Napolitano
+535,77,Maxence,Beauge
+536,76,Tristan,Lamasine
+537,76,Manuel,Mazza
+538,76,Bruno,Kuzuhara
+539,76,Stefan,Popovic
+540,74,Luis Carlos,Alvarez
+541,74,Eduardo,Ribeiro
+542,74,Peter,Fajta
+543,74,Mert,Alkaya
+544,74,James,Story
+545,73,Filippo,Moroni
+546,73,Aidan,McHugh
+547,73,Erik,Arutiunian
+548,73,Stefan,Palosi
+549,71,Lucas,Pouille
+550,71,Christian,Sigsgaard
+551,71,Maks,Kasnikowski
+552,71,Shintaro,Imai
+553,71,Fares,Zakaria
+554,70,Arthur,Weber
+555,70,Blaise,Bicknell
+556,70,Aleksandre,Bakshi
+557,70,Carlos Lopez,Montagud
+558,70,Stefan Adrian,Andreescu
+559,69,Toby,Kodat
+560,69,Paulo Andre Saraiva Dos,Santos
+561,68,Andrea,Guerrieri
+562,68,Ajeet,Rai
+563,68,Kirill,Kivattsev
+564,67,Arda,Azkara
+565,67,Igor,Gimenez
+566,66,Aidan,Kim
+567,66,Alex,Martinez
+568,66,Evan,Zhu
+569,66,Sebastian,Gima
+570,65,Johan Alexander,Rodriguez
+571,65,Nick,Hardt
+572,65,Lucas,Gerch
+573,65,Johan,Nikles
+574,65,Thomas,Faurel
+575,65,Nino,Ehrenschneider
+576,64,Cem,Ilkel
+577,64,Miguel,Tobon
+578,64,Justin,Boulais
+579,64,Facundo,Juarez
+580,64,Gianmarco,Ferrari
+581,64,Stijn,Slump
+582,64,Gerard Campana,Lee
+583,64,Giovanni,Oradini
+584,63,Enzo,Couacaud
+585,63,Sebastian,Sorger
+586,63,Tomasz,Berkieta
+587,63,Mario Gonzalez,Fernandez
+588,63,Yurii,Dzhavakian
+589,62,Kenta,Miyoshi
+590,62,Conner Huertas del,Pino
+591,62,Filip Jeff,Planinsek
+592,62,Jakub,Nicod
+593,62,Filippo,Romano
+594,62,Maxime,Chazal
+595,62,Sergio Callejon,Hernando
+596,62,Adhithya,Ganesan
+597,62,Emilien,Demanet
+598,61,Radu Mihai,Papoe
+599,61,Arthur,Reymond
+600,61,Dusan,Obradovic
+601,61,Cyril,Vandermeersch
+602,61,Dominik,Kellovsky
+603,60,Buvaysar,Gadamauri
+604,60,Manas,Dhamne
+605,60,Alberto Barroso,Campos
+606,60,Amr,Elsayed
+607,60,Adrian,Oetzbach
+608,59,Elmar,Ejupovic
+609,59,Federico,Iannaccone
+610,59,Matthew William,Donald
+611,59,Pavle,Marinkov
+612,58,Emil,Ruusuvuori
+613,58,Igor,Marcondes
+614,58,Kuan-Yi,Lee
+615,58,Yuta,Kikuchi
+616,58,Strong,Kirchheimer
+617,57,Mikael,Ymer
+618,57,Micah,Braswell
+619,57,Michael,Agwi
+620,57,Naoki,Nakagawa
+621,57,Michiel De,Krom
+622,56,Robin,Catry
+623,56,Ivan Marrero,Curbelo
+624,56,Luca,Castagnola
+625,56,Juan,Estevez
+626,56,Sergi Perez,Contri
+627,56,Kenny De,Schepper
+628,56,Constantin Bittoun,Kouzmine
+629,55,Kyle,Edmund
+630,55,Valerio,Aboian
+631,55,Damien,Wenger
+632,55,Joshua,Sheehy
+633,55,Evgenii,Tiurnev
+634,55,Rigele,Te
+635,55,Michal,Krajci
+636,55,Aleksandr,Braynin
+637,55,Karl,Poling
+638,54,Andrew,Paulson
+639,54,Mate,Valkusz
+640,54,Kris Van,Wyk
+641,54,Alejandro Manzanera,Pertusa
+642,54,Axel,Garcian
+643,53,Jacopo,Vasami
+644,53,Ognjen,Milic
+645,53,John,Echeverria
+646,53,Denis,Klok
+647,53,Massimo,Giunta
+648,52,Kyle,Kang
+649,52,Millen,Hurrion
+650,52,Mees,Rottgering
+651,52,Niels,Visker
+652,52,Aziz,Ouakaa
+653,51,Pierluigi,Basile
+654,51,Alexis,Gautier
+655,51,Alafia,Ayeni
+656,51,Sidharth,Rawat
+657,51,Giuseppe La,Vela
+658,50,Nick,Kyrgios
+659,50,Radu David,Turcanu
+660,50,Koki,Matsuda
+661,50,Santiago De La,Fuente
+662,50,Ye Cong,Mo
+663,50,Hayato,Matsuoka
+664,50,Pawit,Sornlaksup
+665,49,Manuel,Guinard
+666,49,Cooper,Williams
+667,49,Alec,Beckley
+668,48,Maximilian,Marterer
+669,48,Pedro,Cachin
+670,48,Tuncay,Duran
+671,48,Felix,Corwin
+672,48,Alejo Sanchez,Quilez
+673,48,Samuele,Pieri
+674,48,Taha,Baadi
+675,47,Julio Cesar,Porras
+676,47,Semen,Pankin
+677,47,Quinn,Vandecasteele
+678,46,Blu,Baker
+679,46,Francesco,Forti
+680,46,Benoit,Paire
+681,46,Gustavo Ribeiro De,Almeida
+682,46,Lorenzo,Sciahbasi
+683,46,James,Watt
+684,46,Peter,Bertran
+685,46,Emile,Hudd
+686,46,Guillaume,Dalmasso
+687,45,Andres Santamarta,Roig
+688,45,Tianhui,Zhang
+689,45,Imanol Lopez,Morillo
+690,45,Amaury,Raynel
+691,45,Jacob,Brumm
+692,44,Theo,Papamalamis
+693,44,Juan Cruz Martin,Manzano
+694,44,Dev,Javia
+695,44,Diego Augusto Barreto,Sanchez
+696,43,Shunsuke,Mitsui
+697,43,Joris De,Loore
+698,43,Alex,Knaff
+699,43,Martin Van Der,Meerschen
+700,43,Matthew,Summers
+701,43,Tim,Handel
+702,42,Gabriel,Debru
+703,42,Ali,Yazdani
+704,42,Yanaki,Milev
+705,41,Pablo Martinez,Gomez
+706,41,Michael,Vrbensky
+707,41,Daniil,Ostapenkov
+708,41,Bogdan,Bobrov
+709,41,Ryan,Fishback
+710,41,Kai,Wehnelt
+711,41,William,Grant
+712,41,John,Sperle
+713,41,Louis,Wessels
+714,40,Alexander,Donski
+715,40,Trey,Hilderbrand
+716,40,Pedro,Rodrigues
+717,40,Daniel,Siniakov
+718,40,Blake,Mott
+719,40,Egor,Gerasimov
+720,40,Alessandro,Pecci
+721,40,Isaiah,Strode
+722,40,Duckhee,Lee
+723,39,Alec,Deckers
+724,39,Mohamed,Safwat
+725,39,Jan,Kumstat
+726,39,Linang,Xiao
+727,39,Lucas,Bouquet
+728,39,Colin,Sinclair
+729,39,Maik,Steiner
+730,39,Michael Bassem,Sobhy
+731,39,Maxence,Bertimon
+732,38,Reda,Bennani
+733,38,Martin,Klizan
+734,38,Marcel,Zielinski
+735,38,Sora,Fukuda
+736,38,Adrien,Gobat
+737,38,Ignacio,Monzon
+738,38,Josip,Simundza
+739,38,Iannis,Miletich
+740,38,Mitsuki Wei Kang,Leong
+741,37,Pierre,Delage
+742,37,Uisung,Park
+743,37,Felix,Balshaw
+744,37,Nicolas,Tepmahc
+745,37,Francisco,Rocha
+746,36,Elliot,Benchetrit
+747,36,Igor,Kudriashov
+748,36,Bautista,Vilicich
+749,36,Alan,Magadan
+750,36,Mwendwa,Mbithi
+751,36,Yuta,Kawahashi
+752,36,Luca,Preda
+753,36,Fausto,Tabacco
+754,36,Niccolo,Catini
+755,35,Lucas Andrade Da,Silva
+756,35,Oscar,Weightman
+757,35,Orlando,Luz
+758,35,Albert Pedrico,Kravtsov
+759,35,Evgeny,Karlovskiy
+760,35,Tai,Sach
+761,35,Leo,Raquillet
+762,35,Ewen,Lumsden
+763,35,Yanis Ghazouani,Durand
+764,35,S D Prajwal,Dev
+765,35,Abel,Forger
+766,35,Samir Hamza,Reguig
+767,34,Pierre Yves,Bailly
+768,34,Roger Pascual,Ferra
+769,34,JiSung,Nam
+770,34,Ilya,Ivashka
+771,34,Yassine,Dlimi
+772,34,Kaylan,Bigun
+773,34,Attila,Boros
+774,34,Samuel Alejandro Linde,Palacios
+775,34,Joaquin Aguilar,Cardozo
+776,34,Rodrigo,Alujas
+777,34,Taiyo,Yamanaka
+778,34,Kosuke,Ogura
+779,34,Artur,Kukasian
+780,34,Dimitris,Sakellaridis
+781,33,J.J.,Wolf
+782,33,Lui,Maxted
+783,33,Tiago,Torres
+784,33,Louis,Dussin
+785,33,Aleksandr,Lobanov
+786,33,Taisei,Ichikawa
+787,33,Leo,Vithoontien
+788,33,Leonardo,Rossi
+789,32,Altug,Celikbilek
+790,32,Orel,Kimhi
+791,32,Adrian,Andreev
+792,32,Yusuke,Kusuhara
+793,32,Gabriel,Ghetu
+794,32,Jose,Pereira
+795,32,Toufik,Sahtali
+796,32,Arthur,Nagel
+797,32,Tomas Curras,Abasolo
+798,32,Noah,Schachter
+799,32,Naoya,Honda
+800,32,Mika,Petkovic
+801,32,Ezekiel,Clark
+802,31,Mathias,Bourgue
+803,31,Gergely,Madarasz
+804,31,Alejandro Turriziani,Alvarez
+805,31,Juan Pablo,Paz
+806,31,Kalin,Ivanovski
+807,31,Ryotaro,Taguchi
+808,31,Carlos Maria,Zarate
+809,31,Daniel Antonio,Nunez
+810,31,Georgii,Kravchenko
+811,31,Nikita,Mashtakov
+812,30,Kristijan,Juhas
+813,30,Jacob,Bradshaw
+814,30,Victor,Lilov
+815,30,Alan Fernando Rubio,Fierros
+816,30,Lorenzo,Rottoli
+817,30,Marlon,Vankan
+818,29,Nick,Chappell
+819,29,Ilya,Snitari
+820,29,Dinko,Dinev
+821,29,Giorgio,Tabacco
+822,29,Joshua,Charlton
+823,29,Ben,Jones
+824,29,Niklas,Schell
+825,28,Alexey,Zakharov
+826,28,Hoyoung,Roh
+827,28,Jeffrey Von Der,Schulenburg
+828,28,Karol,Filar
+829,28,Oliver,Anderson
+830,28,Miles,Jones
+831,28,Ryan,Dickerson
+832,28,Shinji,Hazawa
+833,28,Menelaos,Efstathiou
+834,28,Mert Naci,Turker
+835,28,Alexander,Klintcharov
+836,28,Seydina,Andre
+837,28,Dragos Nicolae,Cazacu
+838,27,Luca,Pow
+839,27,Ryan,Seggerman
+840,27,Patrick,Brady
+841,27,Oliver,Bonding
+842,27,Xiaofei,Wang
+843,27,Max,Schoenhaus
+844,27,Nikola,Slavic
+845,27,Jakub,Filip
+846,27,M Rifki,Fitriadi
+847,27,Daisuke,Sumizawa
+848,27,Lautaro Agustin,Falabella
+849,27,Marko,Maksimovic
+850,27,Wilson,Leite
+851,27,Wishaya,Trongcharoenchaikul
+852,26,Fryderyk,Lechno-Wasiutynski
+853,26,Emon Van Loben,Sels
+854,26,Moise,Kouame
+855,26,Cruz,Hewitt
+856,26,Gilbert Klier,Junior
+857,26,Keisuke,Saitoh
+858,26,Nicolas,Jadoun
+859,25,Diego,Schwartzman
+860,25,Nicolas Ian,Kotzen
+861,25,Karim,Bennani
+861,25,Nikita,Bilozertsev
+863,25,Timofei,Derepasko
+864,25,Jorge,Plans
+865,25,Lucio,Ratti
+866,25,Matyas,Cerny
+867,25,Mikalai,Haliak
+868,25,Chase,Ferguson
+869,24,Savriyan,Danilov
+870,24,Pablo Masjuan,Ginel
+871,24,Filip,Pieczonka
+872,24,Tomas Serrano,Luis
+873,24,Kasra,Rahmani
+874,24,Joao Victor Couto,Loureiro
+875,24,Tomas,Farjat
+876,24,Chirag,Duhan
+877,24,Daniel De,Jonge
+878,24,Amit,Vales
+879,24,Jesse,Delaney
+880,24,Mihai Razvan,Marinescu
+881,24,Pavlos,Tsitsipas
+882,23,Steven,Diez
+883,23,Matyas,Fuele
+884,23,Scott,Jones
+885,23,Thiago,Cigarran
+886,23,Evan,Bynoe
+887,22,Benjamin,Lock
+888,22,Paul,Inchauspe
+889,22,Jack,Anthrop
+890,22,Yaojie,Zeng
+891,22,Leonardo,Aboian
+892,22,Juan Sebastian,Osorio
+893,22,Peter,Buldorini
+894,22,Benjamin,Torrealba
+895,22,Evgeny,Philippov
+896,22,Samuel,Heredia
+897,22,Andrea,Fiorentini
+898,21,Zoran,Ludoski
+899,21,Gianluca,Mager
+900,21,Rudy,Quan
+901,21,Aoran,Wang
+902,21,Enzo,Wallart
+903,21,Jumpei,Yamasaki
+904,21,Thanapet,Chanta
+905,21,Thomas,Braithwaite
+906,21,Jeremy,Gschwendtner
+907,21,Marcello,Serafini
+908,21,Alexandre,Aubriot
+909,20,Gijs,Brouwer
+910,20,Kaito,Uesugi
+911,20,Pavel,Lagutin
+912,20,Georgi,Georgiev
+913,20,Peter,Makk
+914,20,Martin,Borisiouk
+915,20,Ivan,Ivanov
+916,20,Carles,Hernandez
+917,20,Matisse,Bobichon
+918,20,Kiranpal,Pannu
+919,20,Finn,Murgett
+920,20,Marcus,Walters
+921,20,Simeon,Stankovic
+922,20,Axel,Nefve
+923,20,Kristjan,Tamm
+924,20,Justin,Schlageter
+925,20,Adan Freire Da,Silva
+926,20,Matt,Kuhar
+927,20,Matteo,Covato
+928,20,Pietro,Marino
+929,20,Ignacio Parisca,Romera
+930,20,Michael,Zhu
+931,19,Carl Emil,Overbeck
+932,19,Cesar,Bouchelaghem
+933,19,Matt,Hulme
+934,19,Jea Moon,Lee
+935,19,Lorenzo,Bocchi
+936,19,Petros,Tsitsipas
+937,19,Salvador,Price
+938,19,Enzo Kohlmann De,Freitas
+939,19,Sebastian,Prechtel
+940,19,Chanyeong,Oh
+941,19,Anas,Mazdrashki
+942,19,Lucas,Marionneau
+943,19,Gregor,Ramskogler
+944,19,Rares Teodor,Pieleanu
+945,19,John Hallquist,Lithen
+946,19,Nicolas,Villalon
+947,19,Oscar Jose,Gutierrez
+948,18,Derek,Pham
+949,18,Spencer,Johnson
+950,18,Mateo Barreiros,Reyes
+951,18,Alejo Lorenzo Lingua,Lavallen
+952,18,Maximo,Zeitune
+953,18,Michel,Hopp
+954,18,Younes,Lalami
+955,18,Brian,Bozemoj
+956,18,Hayden,Jones
+957,18,Sam Ryan,Ziegann
+958,18,Stefano,D'Agostino
+959,17,Duarte,Vale
+960,17,Kuang Qing,Xu
+961,17,Andrew,Delgado
+962,17,Dominique,Rolland
+963,17,Stijn,Paardekooper
+964,17,Pepijn,Bastiaansen
+965,17,Kacper,Szymkowiak
+966,17,Isaac,Becroft
+967,17,Shunsuke,Nakagawa
+968,17,Vincent,Marysko
+969,17,Lasse,Poertner
+970,17,Alejandro Juan,Mano
+971,17,Benjamin Thomas,George
+972,17,Sungbeen,Sim
+973,17,Finn,Bass
+974,17,Daniil,Sarksian
+975,17,Diego Fernandez,Flores
+976,17,Giannicola,Misasi
+977,17,Grigoriy,Lomakin
+978,16,Calvin,Mueller
+979,16,Alexander,Vasilev
+980,16,Ryo,Tabata
+981,16,Pietro Romeo,Scomparin
+982,16,Sebastian,Dominko
+983,16,Oskari,Paldanius
+984,16,Luca,Staeheli
+985,16,Maxim,Shin
+986,16,Fernando,Cavallo
+987,16,Qian,Sun
+988,16,Maximilian,Homberg
+989,16,Elgin,Khoeblal
+990,16,Jasza,Szajrych
+991,16,Yaroslav,Demin
+992,15,Ozan,Baris
+993,15,Aleksa,Ciric
+993,15,Oscar,Otte
+995,15,Cooper,Woestendick
+996,15,Alexander,Kotzen
+997,15,Elijah,Strode
+998,15,Thantub,Suksumrarn
+999,15,Ivan,Nedelko
+1000,15,Tymur,Bieldiugin
+1001,15,Siddharth,Vishwakarma
+1002,15,Romain,Faucon
+1003,15,Koray,Kirci
+1004,15,Pengyu,Lu
+1005,15,Hugo,Pierre
+1006,15,Daniele,Rapagnetta
+1007,15,Nathan,Ponwith
+1008,14,Antoine,Cornut-Chauvinc
+1009,14,Simon,Reveniau
+1010,14,Kriish,Tyagi
+1011,14,Lorenzo,Gagliardo
+1012,14,Pedro,Rodenas
+1013,14,Thomas,Deschamps
+1014,14,Benjamin Winter,Lopez
+1015,14,Jesse,Flores
+1016,14,Lucca Helguera,Casado
+1017,14,Andrin,Casanova
+1018,14,Ricardo Rodriguez -,Pace
+1019,14,Ruslan,Tiukaev
+1020,14,Lorenzo,Lorusso
+1021,14,Gian Marco,Ortenzi
+1022,14,Maxence,Rivet
+1023,14,Nikola,Basic
+1024,14,Izan Almazan,Valiente
+1025,14,Juan Bautista,Otegui
+1026,14,Gabriele Maria,Noce
+1027,14,Tomohiro,Masabayashi
+1028,13,Johannes,Ingildsen
+1029,13,Nikola,Milojevic
+1030,13,Jaden,Weekes
+1031,13,Filippo,Speziali
+1032,13,Tom,Zeuch
+1033,13,Jack,Kennedy
+1034,13,Enzo,Aguiard
+1035,13,Samuel Vincent,Ruggeri
+1036,13,Alberto,Bronzetti
+1037,13,Karlis,Ozolins
+1038,13,Alen,Mujakic
+1039,13,David,Poljak
+1040,13,Fermin,Tenti
+1041,13,Sebastian,Fanselow
+1042,13,Ishaque,Eqbal
+1043,13,Ronald,Hohmann
+1044,13,Mika,Lipp
+1045,13,Oscar,Moraing
+1046,13,Ezequiel,Monferrer
+1047,13,Karim,Ibrahim
+1048,13,Nicolas,Bruna
+1049,13,Zura,Tkemaladze
+1050,13,Louis,Tessa
+1051,13,Niccolò,Ciavarella
+1052,13,Jacopo,Bilardo
+1053,13,Lorenzo,Angelini
+1054,13,Nicolas,Ifi
+1055,13,Leyton,Rivera
+1056,13,Diogo,Marques
+1057,13,Preston,Brown
+1058,12,Zhe,Li
+1059,12,Devin,Badenhorst
+1060,12,Juan Sebastian,Gomez
+1061,12,Niels,McDonald
+1062,12,Marc Van Der,Merwe
+1063,12,Vlado,Jankanj
+1064,12,Yun seong,Chung
+1064,12,Oliver,Okonkwo
+1066,12,Cezar Gabriel,Papoe
+1067,12,Markus,Malaszszak
+1068,12,Aliaksandr,Liaonenka
+1069,12,Noel,Larwig
+1070,12,Thando,Longwe-Smit
+1071,12,Yuto,Oki
+1072,12,Leonardo,Malgaroli
+1073,12,Stefan,Vujic
+1074,12,Tomas,Martinez
+1075,12,Andreas,Timini
+1076,11,Benito Sanchez,Martinez
+1077,11,Tiago,Cacao
+1077,11,Dong Ju,Kim
+1079,11,Daniel,Paty
+1080,11,Arklon Huertas Del Pino,Cordova
+1081,11,Karl,Friberg
+1081,11,Jiri,Vesely
+1083,11,Ryotero,Matsumura
+1084,11,Rafael Izquierdo,Luque
+1085,11,Digvijaypratap,Singh
+1086,11,Manish,Sureshkumar
+1087,11,Rafael De,Alba
+1088,11,Phillip,Jordan
+1088,11,Pieter De,Lange
+1090,11,Chen,Dong
+1091,11,Kuzey,Cekirge
+1092,11,Alan,Bojarski
+1093,11,Joao Vitor Goncalves,Ceolin
+1094,11,Aaron,Funk
+1095,11,Antoine,Berger
+1096,11,Bekkhan,Atlangeriev
+1097,11,Daniel,Salazar
+1098,11,Denis,Petak
+1099,11,Xing Dao,Chen
+1100,11,Tyler,Stice
+1101,11,Matthias,Ujvary
+1102,11,Valentin,Basel
+1103,11,Franco,Ribero
+1104,11,Brandon,Perez
+1105,11,Toby,Martin
+1106,11,Boris,Butulija
+1106,11,Noah,Perfetti
+1108,11,Mohamed Nazim,Makhlouf
+1109,10,Stian,Klaassen
+1110,10,Rohan,Murali
+1111,10,Mustafa Ege,Sik
+1112,10,Cleeve,Harper
+1113,10,Ernesto,Escobedo
+1114,10,Alexander,Rozin
+1115,10,Keegan,Rice
+1116,10,Nino,Serdarusic
+1117,10,Joao,Domingues
+1118,10,Andrea,Meduri
+1119,10,Mark,Whitehouse
+1120,10,Matthew,Thomson
+1121,10,Jack,Loutit
+1122,10,Edison,Ambarzumjan
+1123,10,Louis,Larue
+1124,10,Ramkumar,Ramanathan
+1125,10,Charlie,Camus
+1126,10,Vishnu,Vardhan
+1127,10,Piet Luis,Pinter
+1128,10,Markus,Molder
+1129,10,Amir,Omarkhanov
+1130,10,Ivan,Denisov
+1131,10,Mikael,Arseneault
+1132,10,Charles,Bertimon
+1132,10,Hanyi,Liu
+1134,10,Bruno,Fernandez
+1135,10,Jan,Kupcic
+1135,10,Billy,Suarez
+1137,10,Nitin Kumar,Sinha
+1138,10,Yuquan,Jin
+1139,10,Samuele,Seghetti
+1140,10,Noah,Thurner
+1141,10,Saveliy,Ivanov
+1142,9,Ilgiz,Valiev
+1143,9,Joshua,Lapadat
+1143,9,Leonardo,Primucci
+1145,9,Bastian,Malla
+1146,9,James Van,Herzeele
+1147,9,Mario Martinez,Serrano
+1148,9,Alexander,Bernard
+1148,9,Christopher,Li
+1148,9,Marko,Miladinovic
+1151,9,Shu,Matsuoka
+1152,9,Natan,Rodrigues
+1153,9,Charlie,Robertson
+1154,9,Dimitris,Azoidis
+1155,9,Valentin,Lapalu
+1156,9,Aldin,Setkic
+1157,9,Martyn,Pawelski
+1158,9,Ivan,Gretskiy
+1158,9,Yannik,Kelm
+1160,9,Nicolas,Zanellato
+1161,9,Benjamin,Hannestad
+1162,9,Arthur,Bonnaud
+1163,9,Mariano,Tammaro
+1164,9,Yuichiro,Inui
+1165,9,Ali,Habib
+1166,9,Maximilian,Figl
+1167,9,Keshav,Chopra
+1168,8,Thomas,Fancutt
+1168,8,Vignesh,Gogineni
+1170,8,Adrian,Bodmer
+1170,8,Luis Felipe,Miguel
+1172,8,Thijs,Boogaard
+1173,8,Dylan,Dietrich
+1174,8,David,Pichler
+1174,8,Seita,Watanabe
+1176,8,Cengiz,Aksu
+1177,8,Daniel,Cukierman
+1178,8,Patrick,Kaukovalta
+1179,8,Alexander,Stater
+1179,8,Luca,Wiedenmann
+1181,8,Vito,Tonejc
+1182,8,Suk Hyun,Choo
+1183,8,Darian,King
+1183,8,Dominik,Recek
+1185,8,Simon,Beaupain
+1185,8,Benjamin,Willwerth
+1187,8,Tiago,Silva
+1188,8,Pierre Antoine,Faut
+1189,8,Seongwoo,Cho
+1190,8,Savva,Polukhin
+1191,8,Bogdan,Pavel
+1192,8,Szymon,Kielan
+1193,8,Adam,Heinonen
+1194,8,Pranav,Kumar
+1195,8,Deney,Wassermann
+1196,8,Lorenzo,Beraldo
+1196,8,Marcel,Kamrowski
+1198,8,Joshua,Peck
+1199,8,Andres Fernandez,Canovas
+1199,8,Nicolas,Parizzia
+1201,8,Mathieu,Scaglia
+1202,8,Robert,Guna
+1203,8,Federico Aguilar,Cardozo
+1204,8,Viktor,Frydrych
+1204,8,Aristarkh,Safonov
+1206,8,Ammar,Alhogbani
+1206,8,Nikolai,Barsukov
+1208,8,Alexandre,Reco
+1209,8,Gabriele,Bosio
+1209,8,Ioannis,Kountourakis
+1211,8,Tristan,Stringer
+1212,8,Aleksander,Chayka
+1213,8,Sergi Fita,Juan
+1214,8,Philip,Hjorth
+1215,8,Yuta,Tomida
+1216,7,Cosme Rolland De,Ravel
+1217,7,Jamie,Mackenzie
+1218,7,Niels,Ratiu
+1219,7,Alex,Chang
+1220,7,Mathis,Bondaz
+1221,7,Noah,Zamora
+1222,7,Liam,Branger
+1223,7,Tom,Hands
+1224,7,Romain,Gales
+1225,7,Hazem,Naw
+1226,7,Fnu,Nidunjianzan
+1227,7,Rodrigo,Fernandes
+1228,7,Nicholas,Godsick
+1229,7,Geun Jun,Kim
+1230,7,William,Jansen
+1231,7,Martin,Sabas
+1231,7,Gian Luca,Tanner
+1231,7,Ryota,Tanuma
+1234,7,Pawel,Juszczak
+1235,7,Daniel,Bagnolini
+1236,7,Gage,Brymer
+1237,7,Filippo,Alberti
+1238,7,Gabor,Hornung
+1239,7,Jarno,Jans
+1240,7,Jonas Pelle,Hartenstein
+1240,7,George,Lazarov
+1242,7,Anton,Shepp
+1243,7,Liam,Krall
+1244,7,Niels,Lootsma
+1245,7,Aaron Gil,Garcia
+1245,7,Jonas,Kucera
+1247,7,Kane Bonsach,Ganley
+1247,7,Benjamin,Pietri
+1249,7,Enzo Camargo,Lima
+1250,7,Pablo,Trochu
+1251,7,Fadi,Bidan
+1252,7,Marc,Majdandzic
+1253,7,Matas,Vasiliauskas
+1254,7,Ethan,Cook
+1255,7,Alp,Horoz
+1255,7,Sydney,Zick
+1257,7,Leonardo,Cattaneo
+1258,7,Niklas,Waldner
+1259,7,Charles,Chen
+1260,7,Nico,Hipfl
+1261,7,Issei,Okamura
+1262,7,Nikola,Jovic
+1263,7,Lawrence,Bataljin
+1264,7,Manel Lazaro,Juncadella
+1265,7,Joao,Graca
+1266,6,Jason,Jung
+1267,6,Gianluca,Brunkow
+1268,6,Reese,Stalder
+1269,6,Denis,Kudla
+1270,6,Max,Dahlin
+1270,6,Andrej,Loncarevic
+1270,6,Leo,Raquin
+1273,6,Tudor,Batin
+1273,6,Bryce,Nakashima
+1275,6,Filip,Gustafsson
+1275,6,Michal,Novansky
+1277,6,Khololwam,Montsi
+1277,6,Antoine,Vincent
+1279,6,Novak,Novakovic
+1279,6,Connor,Thomson
+1281,6,Maxime,Cressy
+1281,6,Stefan,Latinovic
+1283,6,Adam,Jilly
+1284,6,Vladan,Tadic
+1285,6,Oliver,Ojakaar
+1286,6,François,Musitelli
+1286,6,Edouard,Villoslada
+1286,6,Lingxi,Zhao
+1289,6,Christian,Djonov
+1290,6,David,Eichenseher
+1290,6,Ignacio Antonio Becerra,Otarola
+1292,6,Julian,Cundom
+1292,6,Amador,Salazar
+1292,6,Braden,Shick
+1292,6,Denis,Spiridon
+1296,6,Jackson,Ross
+1296,6,Yua,Taka
+1298,6,Glib,Sekachov
+1299,6,Sekou,Bangoura
+1299,6,Jan,Klimas
+1301,6,Junhyeon,Lee
+1302,6,Oskar,Grzegorzewski
+1302,6,Joe,Leather
+1302,6,Andrea De,Marchi
+1302,6,Daniel,Verbeek
+1306,6,Reece,Falck
+1306,6,Victor Hugo Remondy,Pagotto
+1308,6,Manvydas,Balciunas
+1308,6,Louis Van,Herck
+1310,6,Mateo,Castañeda
+1310,6,Radovan,Michalik
+1312,6,Ignasi Forcano,Aparicio
+1312,6,Jefferson Wendler,Filho
+1312,6,Mateo Del,Pino
+1315,6,Drew Van,Orderlain
+1316,6,Loic Namigandet,Tenguere
+1317,6,Michael,Gloeckler
+1318,6,Juan Jose,Bianchi
+1318,6,Luca,Fantini
+1318,6,Lucca,Pinto
+1321,6,Sheng,Tang
+1322,6,Gokberk,Saritas
+1323,5,Matias Ponce De Leon,Gomila
+1323,5,Jagger,Leach
+1323,5,Siphosothando,Montsi
+1326,5,James,Hopper
+1326,5,Niels Peter Van,Noord
+1326,5,Ziga,Sesko
+1329,5,Yannick Theodor,Alexandrescou
+1329,5,Dylan,Salton
+1331,5,Samuel,Brosset
+1331,5,Luc,Koenig
+1333,5,Collin,Altamirano
+1333,5,Jeremy,Jin
+1333,5,Alex,Kuperstein
+1333,5,Stefan,Seifert
+1337,5,Niklas,Guttau
+1338,5,Andres Gabriel,Ciurletti
+1339,5,Charlelie,Cosnet
+1339,5,Stefan Horia,Haita
+1341,5,Joaquin,Guilleme
+1342,5,Alexis,Gurmendi
+1343,5,Viktor,Markov
+1343,5,Xiaoyin,Yang
+1345,5,Madhwin,Kamath
+1345,5,Bernardo Munk,Mesa
+1345,5,Amir,Milushev
+1345,5,Konstantin,Zhzhenov
+1349,5,Taketo,Takamisawa
+1349,5,Alexander,Wagner
+1351,5,Nicaise,Muamba
+1352,5,Patrik,Munkhammar
+1353,5,Maxwell,Exsted
+1354,5,Toprak,Avcibasi
+1355,5,Illya,Beloborodko
+1355,5,Ioan Alexandru,Chirita
+1357,5,Maikel De,Boes
+1357,5,Edoardo,Zanada
+1359,5,Gabriele,Crivellaro
+1359,5,Lucca,Liu
+1361,5,Alberto Odiseo Alvarado,Berrospi
+1361,5,Conor,Gannon
+1363,5,Adil,Kalyanpur
+1364,5,Noah Lopez,Cherubino
+1364,5,Kody,Pearson
+1366,5,Luc,Fomba
+1366,5,Volodymyr,Iakubenko
+1368,5,Dmitry,Bessonov
+1368,5,Kylian,Collignon
+1368,5,Sergio Planella,Hernandez
+1368,5,Ferdinand Livet,Novkirichka
+1368,5,Antonio,Voljavec
+1373,5,Alessio,Basile
+1374,5,Vuk,Radjenovic
+1374,5,Leonid,Sheyngezikht
+1376,5,Pietro,Pampanin
+1377,5,Nicolas,Buitrago
+1377,5,Filip,Krolo
+1379,5,Alexis,Canter
+1379,5,Tanguy,Genier
+1379,5,Aljaz,Jeran
+1379,5,Benjamin,O'Connell
+1379,5,Alexander,Petrov
+1379,5,Oren,Vasser
+1385,5,Makoto,Ochi
+1385,5,Andrea,Paolini
+1387,5,Francesco,Ferrari
+1388,5,Rafael,Tosetto
+1389,5,Credit,Chaiyarin
+1390,5,Zhenxiong,Dong
+1390,5,Nicolo,Toffanin
+1392,5,Nikita,Ianin
+1392,5,Vadym,Konovchuk
+1392,5,Filippo,Mazzola
+1395,5,Daniel,Batista
+1396,5,Jeremy,Schifris
+1397,4,Blake,Bayldon
+1397,4,Francisco,Cabral
+1397,4,Aleksi,Lofman
+1397,4,Illya,Marchenko
+1397,4,Amirkhamza,Nasridinov
+1402,4,Mehdi,Benchakroun
+1402,4,Guy Orly,Iradukunda
+1402,4,Julian,Ocleppo
+1402,4,Frazier,Rengifo
+1402,4,Azuma,Visaya
+1407,4,Hugo,Car
+1407,4,Rodrigo Crespo,Piedra
+1409,4,Blaz,Rola
+1410,4,Gavin,Goode
+1410,4,Harold,Huens
+1410,4,Timo,Legout
+1413,4,Evan,Burnett
+1413,4,Corey,Craig
+1413,4,Adit,Sinha
+1416,4,Cesar,Cruz
+1416,4,Yaraslav,Shyla
+1416,4,Noa,Vukadin
+1419,4,Jaesung,Choe
+1419,4,Hugo,Coquelin
+1419,4,Edoardo cherie,Ligniere
+1419,4,Alberto,Lim
+1423,4,Nicola,Kuhn
+1423,4,Hugo,Maia
+1423,4,Cing-Yang,Meng
+1423,4,Gilberto,Ravasio
+1427,4,Moritz,Kudernatsch
+1428,4,Walid,Ahouda
+1428,4,Anton,Chekhov
+1428,4,Jangjun,Kim
+1428,4,Damien,Salvestre
+1432,4,Vasco Leote,Prata
+1433,4,Sebastian,Eriksson
+1433,4,Paul Barbier,Gazeu
+1433,4,Preston,Stearns
+1436,4,Duncan,Chan
+1436,4,Alexander,Frusina
+1436,4,Rethin Pranav Senthil,Kumar
+1439,4,Pijus,Vaitiekunas
+1440,4,Kacper,Knitter
+1440,4,David,Naharro
+1440,4,Andreja,Petrovic
+1440,4,Peetu,Pohjola
+1440,4,Kase,Schinnerer
+1445,4,Nathan Anthony,Barki
+1446,4,Miljan,Zekic
+1447,4,Gustavo,Albieri
+1447,4,Richard,Antoni
+1447,4,Yan Cheng,Chen
+1450,4,Sarp,Agabigun
+1450,4,Julian Alonso,Jr
+1450,4,Vit,Kalina
+1450,4,Jirat,Navasirisomboon
+1450,4,Aleksander,Orlikowski
+1455,4,Bharath Nishok,Kumaran
+1455,4,Zane,Stevens
+1457,4,Julien De,Cuyper
+1457,4,Dax,Donders
+1459,4,Artem,Bogomolov
+1459,4,Gian,Gruenig
+1459,4,Giulio,Perego
+1459,4,Rodolfo Jauregui Sainz de,Rozas
+1459,4,Anas Bennour Dit,Sahli
+1464,4,Mikail,Alimli
+1464,4,Iker Urribarrens,Ramirez
+1466,4,Arthur,Bellegy
+1467,4,Mac,Visser
+1468,4,Matei Florin,Breazu
+1468,4,Jack,Bruce-Smith
+1468,4,Gabriel,Evans
+1468,4,Herman,Hoeyeraal
+1472,4,Grigory,Shebekin
+1472,4,Riku,Takahata
+1474,4,Kazuki,Nishiwaki
+1474,4,Richard,Zusman
+1476,4,Fumin,Jiang
+1476,4,Valentin,Kopeikin
+1476,4,Weiwen,Pan
+1479,4,Lorenzo,Comino
+1479,4,Kevin,Edengren
+1479,4,Nikos,Lehmann
+1482,4,Gabriele,Vulpitta
+1483,4,Hernando Jose Escurra,Isnardi
+1484,4,Vlad Cristian,Breazu
+1484,4,Matteo,Lavizzari
+1484,4,Aleksa,Pisaric
+1484,4,Rocco,Valente
+1488,4,James,Beaven
+1488,4,Sasa,Markovic
+1490,4,Luke,Hooper
+1490,4,Yunseok,Jang
+1490,4,Ian Luca Cervantes,Tomas
+1493,4,Matteo,Fondriest
+1493,4,Anthony,Susanto
+1495,4,Giacomo,Crisostomo
+1496,4,Patricio,Alvarado
+1497,4,Leo,Deflandre
+1498,4,Alessandro,Battiston
+1498,4,Corban,Crowther
+1498,4,Tadeo,Meneo
+1501,4,Mihai Alexandru,Coman
+1502,4,Naoki,Tajima
+1503,4,Alexey,Aleshchev
+1504,3,Guido,Andreozzi
+1504,3,Filip,Duda
+1504,3,Kelly,Giese
+1504,3,Evan,King
+1504,3,Lucas,Miedler
+1504,3,Renlong,Pang
+1504,3,Patrik,Trhac
+1511,3,Damien,Clerc
+1512,3,Casey,Hoole
+1512,3,Daniel,Phillips
+1514,3,Luciano,Carraro
+1514,3,Laurence,Teunissen
+1516,3,Wissam,Abderrahman
+1516,3,Tyler,Bowers
+1516,3,Congsup,Congcar
+1516,3,Connor,Doig
+1516,3,Emanuel,Ivanisevic
+1516,3,Weiyi,Kong
+1516,3,Will,Mayew
+1516,3,Dante,Pagani
+1516,3,Alexander,Razeghi
+1516,3,Hudson,Rivera
+1516,3,Jack,Satterfield
+1516,3,Ryan James,Storrie
+1516,3,Isac,Stroemberg
+1516,3,Saki,Tange
+1516,3,Milan,Welte
+1531,3,Bill,Chan
+1531,3,Felipe,Dreer
+1531,3,Zsombor,Velcz
+1534,3,Stepan,Baum
+1534,3,Dillon,Beckles
+1534,3,Chun Ming Gary,Yam
+1537,3,Siwanat,Auytayakul
+1537,3,Keaton,Hance
+1537,3,Mickael,Kaouk
+1537,3,Melvin,Kumar
+1537,3,Maciej,Rajski
+1537,3,Matthew,Rankin
+1537,3,Timofey,Stepanov
+1544,3,Niccolo,Baroni
+1544,3,Ilyas Milad,Fahim
+1544,3,Mikhail,Gorokhov
+1544,3,Aleksei,Mokrov
+1544,3,Stevan,Popovic
+1544,3,Alessio,Vasquez
+1550,3,Matthew,Forbes
+1551,3,Vladimir,Bazilevskiy
+1551,3,Emirhan,Bulut
+1551,3,Enrique Carrascosa,Diaz
+1551,3,Ondrej,Horak
+1551,3,Yusuf,Khamis
+1551,3,William,Mirarchi
+1551,3,Yvo,Panak
+1551,3,Fons Van,Sambeek
+1559,3,Leonardo,Angeloni
+1559,3,Ignacio,Carou
+1559,3,Noah,Johnston
+1559,3,Karim-Mohamed,Maamoun
+1559,3,Rohan,Mehra
+1559,3,Gabriel,Schenekenberg
+1559,3,Darrshan,Suresh
+1559,3,Yu,Tanaka
+1567,3,Thomas,Gerbaud
+1568,3,Vito,Dell'Elba
+1568,3,Tilen,Kovac
+1568,3,Dominick,Mosejczuk
+1568,3,Dian,Nedev
+1568,3,Yshai,Oliel
+1568,3,Nicola,Rispoli
+1568,3,Ainius,Sabaliauskas
+1575,3,Miles,Clark
+1575,3,Stefan,Cooper
+1575,3,Admir,Kalender
+1575,3,Jakub,Kroslak
+1575,3,Lewie,Lane
+1575,3,Ajay,Malik
+1581,3,Yuttana,Charoenphon
+1581,3,Louis,Herman
+1581,3,Nemanja,Malesevic
+1581,3,Arvid,Nordquist
+1581,3,Photos,Photiades
+1581,3,Manuel,Plunger
+1581,3,Benjamin Gusic -,Wan
+1588,3,Sebastiano,Cocola
+1588,3,Mariano,Dedura-Palomero
+1588,3,Viktor,Jovic
+1591,3,Joao Vitor Scramin Do,Lago
+1592,3,Daniil,Bogatov
+1592,3,Alessandro,Coccioli
+1592,3,Alex,Finkelstein
+1592,3,Jan,Hrazdil
+1592,3,Federico,Valle
+1597,3,Leo,Lagarrigue
+1598,3,Rafael Kis,Balazs
+1599,3,Ammar,Elamin
+1599,3,Ye,Hongyu
+1599,3,Haoyuan,Huang
+1599,3,Zekai,Li
+1599,3,Nik,Mikovic
+1599,3,Gheorghe Claudiu,Schinteie
+1599,3,Luke,Simkiss
+1599,3,Raphael,Vaksmann
+1599,3,Pavel,Verbin
+1599,3,Gabriele,Volpi
+1609,3,Daniel,Uta
+1610,3,Egor,Pleshivtsev
+1611,3,Adam Farag,Cao
+1611,3,Andres,Delgadillo
+1611,3,Jonas,Gundacker
+1611,3,Stephane Pierre-Jo,Kamendje
+1611,3,Daniel,Khazime
+1611,3,Stijn,Pel
+1611,3,Bogdan,Seleznev
+1611,3,Alexander,Zgirovsky
+1619,3,Nicolas Garcia,Longo
+1620,3,Kaya,Arinc
+1620,3,Nikola,Djosic
+1620,3,David,Fix
+1620,3,Matt,Ponchet
+1620,3,Bora,Sengul
+1625,3,Andrea,Bacaloni
+1626,3,Parth,Aggarwal
+1627,3,Dmitry,Kopilevich
+1628,3,Carles,Cordoba
+1629,3,Luis Garcia,Paez
+1630,2,Alfred,Almasi
+1630,2,Michael,Antonius
+1630,2,Theo,Arribage
+1630,2,Ulises,Blanch
+1630,2,Casper,Christensen
+1630,2,Remy,Dugardin
+1630,2,Roberto Ferrer,Guimaraes
+1630,2,Omni,Kumar
+1630,2,Loan,Lestir
+1630,2,Ivan,Liutarevich
+1630,2,Baltazar Wiger,Nordas
+1630,2,Fernando,Romboli
+1630,2,Jelani,Sarr
+1630,2,JJ,Tracy
+1630,2,Takeru,Yuzuki
+1630,2,Kacper,Zuk
+1646,2,Billy,Blaydes
+1646,2,Theodore,Dean
+1646,2,Nikita Samuel,Filin
+1646,2,Raul,Garcia
+1646,2,Ray,Ho
+1646,2,Saahith,Jayaraman
+1646,2,Neo,Niedner
+1646,2,Martin Antonio Vergara Del,Puerto
+1646,2,Max,Sheldon
+1655,2,Justin,Barki
+1655,2,Lautaro Correa,Beguerie
+1655,2,Matias Franco,Descotte
+1655,2,Diego,Duran
+1655,2,Noritaka,Koizumi
+1655,2,Oscar,Lacides
+1655,2,Duje,Markovina
+1655,2,Harry,Pugh
+1655,2,Tomas Rengel,Sierra
+1655,2,Flynn,Thomas
+1655,2,Timeo,Trufelli
+1655,2,Nikita,Volonski
+1655,2,Christian,Wedel
+1655,2,Anthony,Wright
+1669,2,Antonio,Caruso
+1669,2,Ye,Chen
+1669,2,Milledge,Cossu
+1669,2,Sebastian,Dominguez
+1669,2,Amine,Jamji
+1669,2,Emiliano,Jorquera
+1669,2,Markos,Kalovelonis
+1669,2,Oskar Brostrom,Poulsen
+1669,2,Patrick,Schoen
+1669,2,Eli,Stephenson
+1679,2,Rishab,Agarwal
+1679,2,Elijah,Cham
+1679,2,Ryan,Colby
+1679,2,Nathan,Cox
+1679,2,Dmitry,Dolzhenkov
+1679,2,Valentin,Garay
+1679,2,Federico,Guarducci
+1679,2,Asahi,Harazaki
+1679,2,Toru,Horie
+1679,2,Jarrod,Joyce
+1679,2,Toshiki,Karigyo
+1679,2,Botond,Kisantal
+1679,2,Espen,Lagarde
+1679,2,Clement,Lemire
+1679,2,Tomas Jordi,Leston
+1679,2,Mikolaj,Lorens
+1679,2,Gasper,Matijasic
+1679,2,Marko,Mesarovic
+1679,2,Petr,Michnev
+1679,2,Diogo,Morais
+1679,2,Shu,Muto
+1679,2,Viacheslav,Ovchinnikov
+1679,2,Ilija,Palavestra
+1679,2,Bengt Johan,Reinhard
+1679,2,Carl,Roothman
+1679,2,Matteo De,Vincentis
+1679,2,Phoenix,Weir
+1679,2,Elias Julian,Werner
+1707,2,Cade,Birrell
+1707,2,Shion,Itsusaki
+1707,2,Vardan,Manukyan
+1707,2,Zack,Viiala
+1711,2,Mousa,Alkotop
+1711,2,Noah,Brownrigg
+1711,2,Ivan,Dreycopp
+1711,2,Rafael,Giotis
+1711,2,Spencer,Gray
+1711,2,Lukas,Hellum-Lilleengen
+1711,2,Carl,Holder
+1711,2,Oskar,Jansson
+1711,2,Arthur,Laborde
+1711,2,Edoardo,Lavagno
+1711,2,Michele,Mecarelli
+1711,2,Aleksandar,Mihailovic
+1711,2,Ren,Nakamura
+1711,2,Mattia,Nannelli
+1711,2,Tomislav Edward,Papac
+1711,2,Noah,Schlagenhauf
+1711,2,Dmytro,Shirokyi
+1711,2,Gunawan,Trismuwantara
+1711,2,Valentin,Vanta
+1730,2,Pranav,Karthik
+1730,2,Alberto,Morolli
+1730,2,Kosuke,Shibano
+1730,2,Ko,Suzuki
+1734,2,Nicolas Rafael Goldberg,Alviani
+1734,2,Taym Al,Azmeh
+1734,2,Aditya Vishal,Balsekar
+1734,2,Siddhant,Banthia
+1734,2,Victor,Braga
+1734,2,Rafael Segado,Esteve
+1734,2,Edoardo De,Filippo
+1734,2,Filiberto,Fumagalli
+1734,2,Giammarco,Gandolfi
+1734,2,Patrik,Homola
+1734,2,Chun-Chien,Hou
+1734,2,Yeong-Seok,Jeong
+1734,2,Matt,Kleiman
+1734,2,Alex,Kobelt
+1734,2,Luka Talan,Lopatic
+1734,2,Kaeri Hernandez,Mariona
+1734,2,"Luis ""Guto""",Miguel
+1734,2,Fabrizio Karol Pio,Osti
+1734,2,Seungmin,Park
+1734,2,Yoshka,Sborowsky
+1734,2,Ezequiel,Simonit
+1734,2,Kian,Vakili
+1734,2,William Rejchtman,Vinciguerra
+1734,2,Gray,Voelzke
+1734,2,Jan,Wygona
+1759,2,Jim,Hendrikx
+1759,2,Shaoyun,Liu
+1761,2,Laurin,Aerne
+1761,2,Henrik,Bladelius
+1761,2,Andrea,Colombo
+1761,2,Valentin,Guadagno
+1761,2,Jesse De,Jager
+1761,2,Noah,Karma
+1761,2,Yuhei,Kono
+1761,2,Rishi,Reddy
+1761,2,Michalis,Sakellaridis
+1761,2,Ryan Augusto Dos,Santos
+1761,2,Daiki,Yoshimura
+1772,2,Antoni,Fabre
+1772,2,Marco,Furlanetto
+1772,2,Sebastian Grundtvig,Jorgensen
+1772,2,Alan,Wazny
+1776,2,Stylianos,Christodoulou
+1776,2,Daniel,Jade
+1776,2,Alvaro,Jimenez
+1776,2,Jules,Marie
+1776,2,Darius Florin,Pop
+1776,2,Tom,Sickenberger
+1776,2,Zach,Stephens
+1776,2,Linghao,Zhang
+1784,2,Roman,Kharlamov
+1784,2,Mikel,Martinez
+1786,2,Alejandro Lopez,Escribano
+1786,2,Moritz,Hoffmann
+1786,2,Hiromasa,Koyama
+1786,2,Arjun,Mehrotra
+1786,2,Jonathan,Mridha
+1786,2,David,Petrovic
+1786,2,Fabien,Salle
+1786,2,Alessandro,Spadola
+1794,2,Adrien,Burdet
+1794,2,Jiri,Cizek
+1794,2,Kabir,Hans
+1794,2,Gabriel,Matuszewski
+1794,2,Luca,Parenti
+1794,2,Rocco,Piatti
+1794,2,Tobias,Sonne
+1794,2,Mateya,Stanisavljevic
+1794,2,Miha,Vetrih
+1794,2,Kerem,Yilmaz
+1804,2,Vesa,Ahti
+1804,2,Peter,Alam
+1804,2,Melih,Anavatan
+1804,2,Felipe De,Dios
+1804,2,Alvaro Bueno,Gil
+1804,2,Abhinav Sanjeev,Shanmugam
+1804,2,Yassine,Smiej
+1804,2,Pierre Antoine,Tailleu
+1812,2,Yuvan,Nandal
+1812,2,Isaac,Nortey
+1812,2,Zhengyu,Sun
+1815,2,Daniel,Domingos
+1815,2,Maan,Kesharwani
+1817,2,Sean,Hess
+1817,2,Alaa,Trifi
+1819,2,Alessandro,Bellifemine
+1820,1,Artur,Aiukhanov
+1820,1,Daniel Aleksandar,Amarandei
+1820,1,Romain,Andres
+1820,1,Joao,Antonio
+1820,1,Juan-Samuel,Arauzo-Martinez
+1820,1,Romeo,Arcuschin
+1820,1,Boris,Arias
+1820,1,David,Asenov
+1820,1,Jiri,Barnat
+1820,1,Jerry,Barton
+1820,1,Bastian,Berenz
+1820,1,Mika,Berghaus
+1820,1,Alexis,Berquier
+1820,1,Juliusz,Bienkiewicz
+1820,1,Federico,Bove
+1820,1,Santiago,Bramajo
+1820,1,Omar,Brigida
+1820,1,Connor,Bruce
+1820,1,Tighe,Brunetti
+1820,1,Alejandro Garcia,Carbajal
+1820,1,Hugo,Cardinaud
+1820,1,Yash,Chaurasia
+1820,1,Mahmoud,Chetouane
+1820,1,Enrique,Collar
+1820,1,Francesco,Cordova
+1820,1,Artem,Dubrivnyy
+1820,1,Birtan,Duran
+1820,1,Samyar,Elyasi
+1820,1,Marcos Castro,Fabra
+1820,1,Jon,Gamble
+1820,1,Sergio Ingles,Garre
+1820,1,Perry,Gregg
+1820,1,Maxim,Groysman
+1820,1,Gus,Grumet
+1820,1,Kornel,Halmos
+1820,1,Mark,Havlicek
+1820,1,Ymerali,Ibraimi
+1820,1,Andrew,Johnson
+1820,1,Mathieu,Josserand
+1820,1,Petar,Jovanovic
+1820,1,Hamza,Karmoussi
+1820,1,Kiruthik Kalyaan Annur Senthil,Kumar
+1820,1,Lance,Lage
+1820,1,Tim,Loosen
+1820,1,Noah Regas,Luis
+1820,1,Cyrus,Mahjoob
+1820,1,Martin,Maldonado
+1820,1,Xavier Ferrer,Mateo
+1820,1,Kaspar,Mathes
+1820,1,Joel,Meda
+1820,1,Moein,Moazam
+1820,1,Eric Ahren,Moonga
+1820,1,Felipe Pinzon,Moreno
+1820,1,Mason,Naumovski
+1820,1,Bruno,Nhavene
+1820,1,Niklas,Niggemann
+1820,1,Dingzheng,Nima
+1820,1,Ricard,Novell
+1820,1,Ignacio,Novo
+1820,1,Alexander Ikenna,Okonkwo
+1820,1,Valdemar Frederik,Pape
+1820,1,Matija,Pecotic
+1820,1,Mattias,Pisanu
+1820,1,Tadija,Radovanovic
+1820,1,Henry,Ren
+1820,1,Rodrigo,Reyna
+1820,1,Agassi,Rusher
+1820,1,Leevi,Saatela
+1820,1,Yan,Sabanin
+1820,1,Edoardo,Santoni
+1820,1,Batyr,Sapaev
+1820,1,Djordje,Sapic
+1820,1,Jan,Sebesta
+1820,1,Jack,Secord
+1820,1,Mitchell,Sheldon
+1820,1,Hayden,Shoemake
+1820,1,Leon,Sloboda
+1820,1,Stephen,Slocombe
+1820,1,Filip,Stidell
+1820,1,Kazuki,Sugimoto
+1820,1,Adam Gabor,Szoke
+1820,1,Luciano,Tacchi
+1820,1,Ryan,Torres
+1820,1,Vaal,Urankar
+1820,1,Iiro,Vasa
+1820,1,Dmitrii,Vasilev
+1820,1,Felipe,Vazquez
+1820,1,Max,Villar
+1820,1,Sam,Wensley
+1820,1,Dawid,Wisniewski
+1820,1,Kai-An,Wu
+1820,1,Yusuke,Yoshikawa
+1820,1,Gavin,Young
+1820,1,Ahmed,Zaki
+1820,1,Carlos,Zerega
+1820,1,William,Zhang
+1820,1,Shixun,Zhu
+1917,1,Danielle,Abadia
+1917,1,Alan,Abdullin
+1917,1,Harrison,Adams
+1917,1,Marcin,Andrzejczak
+1917,1,Iker Gaztambide,Arrastia
+1917,1,Jip Van,Assendelft
+1917,1,Mert,Aytekin
+1917,1,Alexandru Toubi Hebhang,Balan
+1917,1,Tristan,Berard
+1917,1,João Pedro Didoni,Bonini
+1917,1,Luke,Casper
+1917,1,Penn,Charusorn
+1917,1,Jordan,Correia
+1917,1,Sid,Donarski
+1917,1,Mikhail,Dubrouski
+1917,1,Maximus,Dussault
+1917,1,Lorenzo,Esquici
+1917,1,Wen Bo,Fan
+1917,1,Tobias,Franco
+1917,1,Jose,Freitas
+1917,1,Thomas Nicholas,Gadecki
+1917,1,Filippo Francesco,Garbero
+1917,1,Aditya,Govila
+1917,1,Thomas,Gunzinger
+1917,1,Matthew,Harris
+1917,1,Yuya,Hirose
+1917,1,Lucas,Horve
+1917,1,Leonardo,Iemmi
+1917,1,Ilya,Ignatov
+1917,1,Nicola,Ion
+1917,1,Alejandro Jacome,Jaramillo
+1917,1,Patrick,Jozwicki
+1917,1,Kaigaoge,Kang
+1917,1,Nicolas,Kobelt
+1917,1,Veljko,Krstic
+1917,1,Yazid,Lahjomri
+1917,1,Jun Hao,Luo
+1917,1,Karol,Malirz
+1917,1,Tomas,Marin
+1917,1,Daniel,Marincas
+1917,1,Benjamin,Martin
+1917,1,Ashton,Mcleod
+1917,1,Milos,Mikovic
+1917,1,Jean-Christian,Morandais
+1917,1,Freddy,Murray
+1917,1,Gabriel Elicha,Navas
+1917,1,Andy,Nguyen
+1917,1,Nicolas Hurtado,Novoa
+1917,1,Nicolas,Oliveira
+1917,1,Arnav Vijay,Paparkar
+1917,1,Boris,Pokotilov
+1917,1,Loris,Pourroy
+1917,1,Peter Benjamin,Privara
+1917,1,Yannik,Rahman
+1917,1,Arjun,Rathi
+1917,1,Lucas,Renard
+1917,1,Philippe,Renard
+1917,1,Pablo,Robledo
+1917,1,Jan,Sadzik
+1917,1,Hiroki,Sakagawa
+1917,1,Jonas,Schaer
+1917,1,Joao,Silva
+1917,1,Nicholas,Steiglehner
+1917,1,Gustaf,Strom
+1917,1,Elias,Sumann
+1917,1,Leonardo,Taddia
+1917,1,Jin Peng,Tang
+1917,1,Daniel,Tazabekov
+1917,1,Kai,Thompson
+1917,1,Aadarsh,Tripathi
+1917,1,Nathan,Trouve
+1917,1,Venedikt,Tsirikidze
+1917,1,Cagan Efe,Tufekci
+1917,1,Yubel,Ubri
+1917,1,Abdulaziz,Usmonjonov
+1917,1,Alexander,Vikhlyantsev
+1917,1,Max,Westphal
+1917,1,Aaron James,Williams
+1917,1,Maximus Zavier,Wong
+1917,1,Arturs,Zagars
+1997,1,Damir,Abdusamadov
+1997,1,Mohammad,Alkotop
+1997,1,Christos,Antonopoulos
+1997,1,Sergio,Badini
+1997,1,Dusan,Baranec
+1997,1,Flavio,Bocci
+1997,1,Thanaphat,Boosarawongse
+1997,1,Miguel Angel,Cabrera
+1997,1,Filippo,Callerio
+1997,1,Vasilios,Caripi
+1997,1,Dario Alexandru,Ciobotaru
+1997,1,Nav,Dayal
+1997,1,Julian,Desousa
+1997,1,Oskari,Eerola
+1997,1,Tarek,Erlewein
+1997,1,Liam,Gavrielides
+1997,1,Alexander,Glomb
+1997,1,Patricio Betancourt,Gonzalez
+1997,1,Julius Maximilian,Haus
+1997,1,Ryan,Haviland
+1997,1,Liam,Hignett
+1997,1,Alex,Jones
+1997,1,Glauco Pinheiro Da Cruz,Junior
+1997,1,Dorian,Juszczak
+1997,1,Udit,Kamboj
+1997,1,Alexander,Krylov
+1997,1,Justin,Lenders
+1997,1,Isaac,Lhomond
+1997,1,Cian,Maguire
+1997,1,Adam,Majchrzak
+1997,1,Richard,Mallory
+1997,1,Norbert,Marosik
+1997,1,Maciej,Matuszczyk
+1997,1,Jack Patrick,Mcgary
+1997,1,Stefan,Menichella
+1997,1,Andreas,Messis
+1997,1,Mak,Mikovic
+1997,1,Javier,Molino
+1997,1,William,Mroz
+1997,1,Abdulhamid,Mubarak
+1997,1,Botond,Nagy
+1997,1,Maximilian,Oezcelik
+1997,1,Patrik,Oplustil
+1997,1,Kunanan,Pantaratorn
+1997,1,Daniil,Piatrouski
+1997,1,Tomas,Pinho
+1997,1,Roman,Postolka
+1997,1,Michael Alejandro Beltran,Rubio
+1997,1,Tim,Ruehl
+1997,1,Piotr,Siekanowicz
+1997,1,Fredrik Krogh,Solheim
+1997,1,Samuel,Stolarik
+1997,1,Yusaku,Sugaya
+1997,1,Bjorn,Swenson
+1997,1,Dean,Thurner
+1997,1,Harry,Thursfield
+1997,1,Alexander,Ushakov
+1997,1,Nikola Djukic,Valera
+1997,1,Juan Carlos Fuentes,Vasquez
+1997,1,Henrik,Villanger
+1997,1,Benjamin,Vitter
+1997,1,Jakub,Vrba
+1997,1,Yassin Ahmed,Wageh
+1997,1,Jack Karlsson,Wistrand
+1997,1,Yamato,Yukawa
+1997,1,Vitaliy,Zatsepin
+1997,1,Gonzalo,Zeitune
+1997,1,Ilias,Zimmermann
+1997,1,Jonas Eriksson,Ziverts
+2066,1,Hamza El,Amine
+2066,1,Anton,Arzhankin
+2066,1,Achilles,Belkovics
+2066,1,Max,Benaim
+2066,1,Gregorio,Biondolillo
+2066,1,Dakotah,Bobo
+2066,1,David Cristian,Carteputreda
+2066,1,Pavlos,Christoforakis
+2066,1,Mathys,Domenc
+2066,1,Anthony,Genov
+2066,1,Gregor,Hausberger
+2066,1,Antoine,Hoang
+2066,1,Sean,Hodkin
+2066,1,Vladimir,Holban
+2066,1,Roan,Jones
+2066,1,Karlo,Kajin
+2066,1,Tarun,Karra
+2066,1,Reuben De,Klerk
+2066,1,Samuil,Konov
+2066,1,Andrei,Kunitsyn
+2066,1,Tomas,Lanik
+2066,1,Jules,Leroux
+2066,1,Thijmen,Loof
+2066,1,Mirko,Martinez
+2066,1,Ahmed,Mouhan
+2066,1,Noppadol,Noikor
+2066,1,William,Nolan
+2066,1,Minjong,Park
+2066,1,Piotr,Pawlak
+2066,1,Julien,Penzlin
+2066,1,Justin,Roberts
+2066,1,Savva,Rybkin
+2066,1,Michael,Shaw
+2066,1,Fred,Simonsson
+2066,1,Mattias,Southcombe
+2066,1,Calin Teodor,Stirbu
+2066,1,Roland,Stuurman
+2066,1,Guillermo,Tunas
+2066,1,Paul,Valsecchi
+2066,1,Matei,Varbanciu
+2066,1,Alex Santino Nuñez,Vera
+2066,1,Antoine,Walch
+2066,1,Kai-I,Wang
+2066,1,Weitao,Xu
+2066,1,Yash,Yadav
+2066,1,Fernando,Yamacita
+2112,1,Jose Dominguez,Alonso
+2112,1,Abraham,Asaba
+2112,1,Sergey,Betov
+2112,1,Ivan,Biletic
+2112,1,Leonardo,Borrelli
+2112,1,Giovanni,Calvano
+2112,1,Sven,Corbinais
+2112,1,Bryan Hernandez,Cortes
+2112,1,Jeffrey,Fradkin
+2112,1,Alan Raul Sau,Franco
+2112,1,Andrei Corneliu,Gadoiu
+2112,1,Henri,Haupt
+2112,1,Yeonsu,Jeong
+2112,1,Rein,Koenders
+2112,1,Lucky Candra,Kurniawan
+2112,1,Karl Kazuma,Lee
+2112,1,Dylan,Long
+2112,1,Lachlan James,Mcfadzean
+2112,1,Fanming,Meng
+2112,1,Matteo,Mesaglio
+2112,1,Zhou,Mingzhou
+2112,1,Saba George,Nanobashvili
+2112,1,Daniel Lara,Salmeron
+2112,1,Lev,Seidman
+2112,1,Iker,Sevilla
+2112,1,Dheeraj Kodancha,Srinivasan
+2112,1,Mikal,Statham
+2112,1,Vullnet,Tashi
+2112,1,Benoit,Torcq
+2112,1,Joe,Tyler
+2112,1,Qiulin,Wang
+2112,1,Bang Shuo,Yin
+2144,1,Marco,Alvarez
+2144,1,Alejandro,Arcila
+2144,1,Mateo,Carballo
+2144,1,Ryusuke,Horiuchi
+2144,1,Uladzimir,Ignatik
+2144,1,Raghav,Jaisinghani
+2144,1,Adam,Jones
+2144,1,Atakan,Karahan
+2144,1,Makar,Krivoshchekov
+2144,1,Matic,Kriznik
+2144,1,Vladislav,Melnic
+2144,1,Silvio,Mencaglia
+2144,1,Matei Cristian,Onofrei
+2144,1,Drazen,Petrovic
+2144,1,Peter,Sallay
+2159,1,Simone,Agostini
+2159,1,Nicolas Esteban Rico,Arias
+2159,1,Alejandro,Bancalari
+2159,1,Jake Van,Emburgh
+2159,1,Nicolas,Hollender
+2159,1,Jan,Jermar
+2159,1,Alejandro Melero,Kretzer
+2159,1,Essa,Qabazard
+2159,1,Lazar,Vojinovic
+2159,1,Tsz Fu,Wong
+2159,1,Minghui,Zhang
+2170,1,Matic,Dimic
+2170,1,Carlos,Giraldi
+2170,1,Xirui,Han
+2170,1,Enmanuel,Munoz
+2170,1,Hugo,Ouzilou
+2170,1,Nicolas,Robert
+2170,1,Alvaro Peiro,Serrano
+2170,1,Atharva,Sharma
+2178,1,Aryan,Lakshmanan
+2178,1,Andrea,Motta
+2178,1,Kyle,Overmyer
+2181,1,Louis,Allen
+2181,1,Ty,Host
+2183,1,Jayden,Court
+2183,1,Benjamin,Torres
+2185,1,Kazuma,Kawachi
+2185,1,Tobia Costanzo Baragiola,Mordini
+2185,1,Guilherme,Valdoleiros
